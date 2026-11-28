@@ -2,7 +2,7 @@
   "id": "WorkshopActivity",
   "name": "Activity Log",
   "author": "jhonf441",
-  "version": "2.12.1",
+  "version": "2.12.2",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/jhonf441/WorkshopActivity",
   "tags": [
@@ -20,9 +20,9 @@
     "permissions.json"
   ],
   "dwcFiles": [
-    "css/WorkshopActivity.4b9c94dd.css",
-    "css/WorkshopActivity.4b9c94dd.css.gz",
-    "js/WorkshopActivity.d0d393b3.js",
-    "js/WorkshopActivity.d0d393b3.js.gz"
+    "css/WorkshopActivity.bf2a0013.css",
+    "css/WorkshopActivity.bf2a0013.css.gz",
+    "js/WorkshopActivity.739f8043.js",
+    "js/WorkshopActivity.739f8043.js.gz"
   ]
 }

@@ -1,5 +1,9 @@
 # WorkshopActivity -- historial de versiones
 
+## 2.12.2 -- 2026-11-28
+
+- fix: buttons, chips and tabs no longer show a framed shadow around them (the invisible touch area was drawing Vuetify's raise shadow)
+
 ## 2.12.1 -- 2026-11-24
 
 - Previous layout back (Today, History, Phone alerts, Live jobs as before) with the new style: buttons 32 (touch area 40), row Delete as a red text button, last event in words (today / yesterday / date), no forced uppercase in separators and titles
